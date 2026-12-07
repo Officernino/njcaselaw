@@ -26,7 +26,6 @@
   section{padding:18px 0}
   .cards{display:flex;flex-direction:column;gap:14px;margin-top:8px}
   .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;transition:background .15s}
-  .card:hover{background:var(--card-hover)}
   .card h2{font-size:19px;font-weight:700}
   .card p{color:var(--muted);font-size:14px;margin-top:4px}
   .tags{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
@@ -38,6 +37,7 @@
   .disclaimer{border-top:1px solid var(--line);margin-top:34px;padding:22px 0 10px;color:var(--muted);font-size:12.5px}
   footer{padding:26px 0 44px;color:var(--muted);font-size:12.5px;text-align:center}
   footer a{color:var(--muted)}
+  .preview{border:1px solid var(--gold-dim);border-radius:12px;padding:10px 14px;color:var(--gold);font-size:13px;font-weight:600;margin:16px 0 4px}
   .status{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:13px;margin-top:10px}
   .dot{width:8px;height:8px;border-radius:50%;background:var(--gold);display:inline-block}
 </style>
@@ -52,21 +52,22 @@
   </header>
 
   <section>
+    <div class="preview">Preview: the libraries are loaded and search opens soon. The cards below are not links yet.</div>
     <div class="cards">
       <div class="card">
         <h2>Criminal Offenses</h2>
         <p>Title 2C &middot; elements, grading, penalties</p>
-        <div class="tags"><span class="pill">920 statutes loaded</span><span class="pill gray">Offense cards in review</span></div>
+        <div class="tags"><span class="pill">920 statutes</span><span class="pill gray">Offense cards in review</span></div>
       </div>
       <div class="card">
         <h2>Motor Vehicle Offenses</h2>
         <p>Title 39 &middot; violations, points, penalties</p>
-        <div class="tags"><span class="pill">1,680 statutes loaded</span><span class="pill gray">Offense cards in review</span></div>
+        <div class="tags"><span class="pill">1,680 statutes</span><span class="pill gray">Offense cards in review</span></div>
       </div>
       <div class="card">
         <h2>Case Law Library</h2>
         <p>NJ opinions with summaries and holdings</p>
-        <div class="tags"><span class="pill">1,104 opinions</span><span class="pill gray">Searchable</span></div>
+        <div class="tags"><span class="pill">1,104 opinions</span><span class="pill gray">Search opening soon</span></div>
       </div>
       <div class="card">
         <h2>AG Directives &amp; Guidelines</h2>
